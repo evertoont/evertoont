@@ -1,0 +1,61 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    # Daily at 06:23 UTC (03:23 America/Sao_Paulo).
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Generate profile metrics
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          # Public profile queries require a classic PAT with no scopes.
+          # https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          user: evertoont
+          filename: github-metrics.svg
+          committer_branch: ${{ github.event.repository.default_branch }}
+          output_action: commit
+          output_condition: data-changed
+
+          template: classic
+          base: activity
+          config_timezone: America/Sao_Paulo
+          config_animations: "no"
+          config_order: calendar, base.activity+community, languages
+          plugins_errors_fatal: "yes"
+
+          plugin_calendar: "yes"
+          plugin_calendar_limit: 1
+
+          plugin_languages: "yes"
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 5
+          plugin_languages_details: percentage
+          plugin_languages_colors: "0:#7aa2f7, 1:#89b4fa, 2:#a9b1d6, 3:#737aa2, 4:#565f89"
+
+          # A restrained Tokyo Night-inspired palette on the classic template.
+          extras_css: |
+            svg { color: #c0caf5; }
+            svg.no-animations { background-color: #1a1b27; border-radius: 8px; }
+            h1, h2, h3 { color: #7aa2f7; }
+            .field svg { fill: #737aa2; }
+            svg.calendar rect[fill="#ebedf0"] { fill: #24283b; }
+            svg.calendar rect[fill="#9be9a8"] { fill: #343b58; }
+            svg.calendar rect[fill="#40c463"] { fill: #565f89; }
+            svg.calendar rect[fill="#30a14e"] { fill: #737aa2; }
+            svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }
