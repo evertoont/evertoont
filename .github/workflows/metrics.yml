@@ -47,16 +47,27 @@ jobs:
           plugin_languages_ignored: python, scss, shell
           plugin_languages_limit: 5
           plugin_languages_details: percentage
-          plugin_languages_colors: "0:#7aa2f7, 1:#89b4fa, 2:#a9b1d6, 3:#737aa2, 4:#565f89"
+          plugin_languages_colors: "0:#7aa2f7, 1:#bb9af7, 2:#c0caf5, 3:#737aa2, 4:#565f89"
 
           # A restrained Tokyo Night-inspired palette on the classic template.
+          # Calendar levels follow an OKLCH ramp with evenly spaced lightness steps.
           extras_css: |
-            svg { color: #c0caf5; }
-            svg.no-animations { background-color: #1a1b27; border-radius: 8px; }
-            h1, h2, h3 { color: #7aa2f7; }
+            svg { color: #a9b1d6; }
+            svg.no-animations { background-color: #1a1b27; border-radius: 10px; }
+            .items-wrapper { padding: 1px 0 12px; }
+            h1, h2, h3 { color: #c0caf5; }
+            h2 { font-size: 15px; font-weight: 600; margin: 12px 0 8px; }
+            h2.field svg { fill: #7aa2f7; }
             .field svg { fill: #737aa2; }
+            .largeable .row > section { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; row-gap: 4px; }
+            .largeable h2 { grid-column: 1 / -1; }
+            section.column > h3 { align-self: flex-start; margin: 0 0 6px 13px; font-size: 12px; color: #9aa5ce; }
+            svg.bar { margin: 0 0 10px; }
+            .field.language.details { color: #c0caf5; }
+            .field.language.details small { color: #9aa5ce; font-variant-numeric: tabular-nums; }
+            svg.calendar text { fill: #737aa2; }
             svg.calendar rect[fill="#ebedf0"] { fill: #24283b; }
-            svg.calendar rect[fill="#9be9a8"] { fill: #343b58; }
-            svg.calendar rect[fill="#40c463"] { fill: #565f89; }
-            svg.calendar rect[fill="#30a14e"] { fill: #737aa2; }
+            svg.calendar rect[fill="#9be9a8"] { fill: #394367; }
+            svg.calendar rect[fill="#40c463"] { fill: #4f6095; }
+            svg.calendar rect[fill="#30a14e"] { fill: #6580c5; }
             svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }
