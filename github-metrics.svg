@@ -456,7 +456,7 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 </g>
                                 <g transform="translate(720, 0)">
                                     <rect class="day" x="0" y="4" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="0" y="19" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="19" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="34" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </g>
@@ -522,11 +522,11 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="365.7502376470935" height="8" fill="#7aa2f7"/>
-                    <rect mask="url(#languages-bar)" x="365.7502376470935" y="0" width="31.22170629559294" height="8" fill="#89b4fa"/>
-                    <rect mask="url(#languages-bar)" x="396.9719439426865" y="0" width="30.390795100781336" height="8" fill="#a9b1d6"/>
-                    <rect mask="url(#languages-bar)" x="427.3627390434678" y="0" width="28.701825087523687" height="8" fill="#737aa2"/>
-                    <rect mask="url(#languages-bar)" x="456.06456413099147" y="0" width="3.9354358690085007" height="8" fill="#565f89"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="392.84799996377774" height="8" fill="#7aa2f7"/>
+                    <rect mask="url(#languages-bar)" x="392.84799996377774" y="0" width="33.53486508329994" height="8" fill="#89b4fa"/>
+                    <rect mask="url(#languages-bar)" x="426.38286504707764" y="0" width="30.82829051179828" height="8" fill="#a9b1d6"/>
+                    <rect mask="url(#languages-bar)" x="457.21115555887593" y="0" width="2.605559668294406" height="8" fill="#737aa2"/>
+                    <rect mask="url(#languages-bar)" x="459.81671522717033" y="0" width="0.18328477282966243" height="8" fill="#565f89"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -538,7 +538,7 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 TypeScript
                             </div>
                             <small>
-                                <div>79.51%</div>
+                                <div>85.4%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -546,10 +546,10 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#a9b1d6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                SCSS
+                                CSS
                             </div>
                             <small>
-                                <div>6.61%</div>
+                                <div>6.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -557,10 +557,10 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#565f89" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                Shell
                             </div>
                             <small>
-                                <div>0.86%</div>
+                                <div>0.04%</div>
                             </small>
                         </div>
                     </section>
@@ -573,7 +573,7 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 JavaScript
                             </div>
                             <small>
-                                <div>6.79%</div>
+                                <div>7.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -581,10 +581,10 @@ svg.calendar rect[fill="#216e39"] { fill: #7aa2f7; }</style>
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#737aa2" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                CSS
+                                HTML
                             </div>
                             <small>
-                                <div>6.24%</div>
+                                <div>0.57%</div>
                             </small>
                         </div>
                     </section>
