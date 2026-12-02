@@ -31,9 +31,9 @@ I believe the real difference lies in **doing the fundamentals exceptionally wel
 
 ### Areas of interest
 
-- AI-powered applications
 - Product Engineering
 - Mobile Development
+- AI-powered Products
 - User Experience & Product Design
 
 ---
